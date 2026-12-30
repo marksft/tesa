@@ -1,5 +1,7 @@
 {
   "versao": "1.3.0",
-  "novidades": [- Suavização de malha nas reconstruções 3D.
-- Exportação de vídeo com rotação de 360° do modelo 3D.]
+  "novidades": [
+    "Suavização de malha nas reconstruções 3D.",
+    "Exportação de vídeo com rotação de 360° do modelo 3D."
+  ]
 }
